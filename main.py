@@ -35,6 +35,20 @@ REQUIRED = (
 )
 
 
+STOCK = ("keyboard", "hairball", "tuna", "when I feel like it", "red dot")
+
+
+def reject_stock(entry):
+    """Freshness guard: refuse the cliches the tournament eliminated."""
+    lowered = entry.lower()
+    hits = [phrase for phrase in STOCK if phrase in lowered]
+    if hits:
+        raise ValueError(f"entry fell back to stock cat jokes: {hits}")
+    if entry.count("!") > 1:
+        raise ValueError("deadpan line: at most one exclamation mark")
+    return entry
+
+
 def validate(entry):
     """Fail loudly if the entry ever drifts outside the 1-200 gate."""
     if not 1 <= len(entry) <= 200:
@@ -47,7 +61,7 @@ def validate(entry):
     missing = [token for token in REQUIRED if token not in entry]
     if missing:
         raise ValueError(f"entry is missing required parts: {missing}")
-    return entry
+    return reject_stock(entry)
 
 
 
