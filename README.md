@@ -1,4 +1,4 @@
-# Cat Out-of-Office: Performance Review Pending, Verdict at 3:41 A.M.
+# Cat Out-of-Office: Apartment Audited, Report Filed Under the Rug
 
 [![make.fun bounty](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5?utm_source=github&utm_medium=readme&utm_campaign=u-geanvitor1-cat-s-out-of-office-aa7fccc5)
 [![rank](https://make.fun/badge/u-geanvitor1-cat-s-out-of-office-aa7fccc5/Muspinku/makefun-cat-ooo-dec18/rank.svg)](https://make.fun/bounty/u-geanvitor1-cat-s-out-of-office-aa7fccc5/leaderboard)
@@ -11,18 +11,18 @@ laugh, a feline voice, one-line punch, and freshness over stock cat jokes.
 
 ## The entry (157 characters)
 
-> Out of office: She returns Jan 2, pending my performance review.
-> Absence: 11 days. Excuse filed: 'beach.' Verdict lands at 3:41 a.m. on
-> her pillow. — The cat
+> Auto-reply: Owner on a beach. I have audited the apartment: 3 socks
+> missing, 1 vase 'fell,' 47 hairs on her black coat. Report filed under
+> the rug. — The cat
 
-Second shot. The first line (Kyoto, 11 yogurts, a cold side of the bed)
-placed 4833 of 5227 on the blind board: warm, but a deadpan judge read it
-as sentimental rather than funny. Eighteen fresh variants from two
-independent pools were self-judged pairwise against the published brief;
-an independent verifier scored this champion 46/50 against the old line's
-34/50 (margin 4 of 5). HR bureaucracy run by a cat — performance review,
-absence record, excuse on file — with the verdict delivered physically at
-3:41 a.m. onto the owner's pillow. No keyboard, no tuna, no red dot.
+Final shot. The first line placed 4833 of 5227 on the blind board; the
+second (a performance review, verdict at 3:41 a.m.) still sounded like an
+office worker. Before the deadline, eight fresh variants from a new angle
+pool were self-judged pairwise against the running entry; an independent
+verifier scored this audit line 46/50 against the running entry's 40/50,
+margin 3 of 5. Three items of damage itemised like evidence, one vase that
+merely "fell", and the report filed where cats file everything. No
+keyboard, no tuna, no red dot.
 
 ## Run
 

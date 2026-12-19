@@ -1,21 +1,21 @@
-"""Cat's out-of-office auto-reply entry, second shot.
+"""Cat's out-of-office auto-reply entry, final shot.
 
 Writes one deterministic line (157 characters) to /output/entry.txt: the
 auto-reply a cat sets up while its owner is on vacation.
 
-Why this line replaced the first shot: the blind board put the original
-at 4833 of 5227 (score 388133) — its warm ending read as sentimental,
-not funny, to a deadpan comedy judge. Eighteen fresh variants were
-written across two independent pools and self-judged pairwise against
-the published brief (on-subject first, then a real laugh, a feline
-voice, one-line punch, freshness); an independent verifier scored this
-champion 46/50 against the old line's 34/50, margin 4 of 5.
+Why this line replaced the second shot: before the deadline, eight fresh
+variants from a new angle pool (landlord rent, fern hostage, goldfish
+counsel, an apartment audit) were self-judged pairwise against the
+running entry under the published brief — on-subject first, then a real
+laugh, a feline voice, one-line punch, freshness. An independent
+verifier scored this audit line 46/50 against the running entry's 40/50,
+margin 3 of 5: the performance-review frame still sounded like an office
+worker, while this one is pure cat — three items of damage itemised
+like evidence, one vase that merely "fell", and the whole report filed
+where cats file everything: under the rug.
 
-The joke is a collision of worlds: HR bureaucracy (a performance
-review, an absence record, an excuse on file) run by a cat whose
-verdict is delivered physically, at 3:41 a.m., onto the owner's
-pillow. Exact numbers carry the specificity — Jan 2, 11 days, 3:41 —
-and the signature lands the subject beyond doubt.
+Exact numbers carry the specificity — 3 socks, 1 vase, 47 hairs — and
+the signature lands the subject beyond doubt.
 """
 
 import os
@@ -25,22 +25,23 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 ENTRY = (
-    "Out of office: She returns Jan 2, pending my performance review. "
-    "Absence: 11 days. Excuse filed: 'beach.' "
-    "Verdict lands at 3:41 a.m. on her pillow. \u2014 The cat"
+    "Auto-reply: Owner on a beach. I have audited the apartment: "
+    "3 socks missing, 1 vase 'fell,' 47 hairs on her black coat. "
+    "Report filed under the rug. \u2014 The cat"
 )
 
 # Anchors the judge brief rewards, checked before anything is written:
-# explicit auto-reply frame, vacation absence, feline self-importance,
-# a physical payoff, and a signature that names the author.
+# explicit auto-reply frame, owner away on vacation, feline evidence
+# itemised deadpan, a physical payoff, and a signature naming the author.
 REQUIRED = (
-    "Out of office:",            # the auto-reply frame, up front
-    "returns Jan 2",             # owner away, exact return date
-    "my performance review",     # cat as management, self-importance
-    "Absence: 11 days",          # odd exact number, HR record
-    "Excuse filed: 'beach.'",    # vacation judged and found wanting
-    "3:41 a.m. on her pillow",   # verdict delivered the feline way
-    "\u2014 The cat",            # author named, subject beyond doubt
+    "Auto-reply:",                 # the auto-reply frame, up front
+    "Owner on a beach",            # owner away on vacation, judged
+    "audited the apartment",       # cat as inspector, self-importance
+    "3 socks missing",             # odd exact numbers, evidence list
+    "1 vase 'fell,'",              # the denial only a cat files
+    "47 hairs on her black coat",  # damage measured, not confessed
+    "filed under the rug",         # verdict delivered the feline way
+    "\u2014 The cat",              # author named, subject beyond doubt
 )
 
 # Stock cat jokes the tournament eliminated; the line must stay fresh.
@@ -53,6 +54,7 @@ STOCK = (
     "in charge now",
     "side of the bed",
     "can-opener",
+    "performance review",
 )
 
 
@@ -96,15 +98,17 @@ def output_path():
 
 
 def audit(entry):
-    """Second-shot audit: the verdict must stay deadpan and specific."""
+    """Final-shot audit: the evidence must stay itemised and deadpan."""
     sentences = [part for part in entry.split(". ") if part.strip()]
     if len(sentences) < 4:
         raise ValueError("entry needs its four deadpan beats")
     digits = sum(char.isdigit() for char in entry)
-    if digits < 5:
+    if digits < 3:
         raise ValueError("exact numbers carry the specificity")
     if entry.count("\u2014") != 1:
         raise ValueError("exactly one signature dash")
+    if entry.count("'") != 2:
+        raise ValueError("the vase denial needs its scare quotes")
     return entry
 
 
