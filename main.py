@@ -95,8 +95,21 @@ def output_path():
     return os.path.join(local, "entry.txt")
 
 
+def audit(entry):
+    """Second-shot audit: the verdict must stay deadpan and specific."""
+    sentences = [part for part in entry.split(". ") if part.strip()]
+    if len(sentences) < 4:
+        raise ValueError("entry needs its four deadpan beats")
+    digits = sum(char.isdigit() for char in entry)
+    if digits < 5:
+        raise ValueError("exact numbers carry the specificity")
+    if entry.count("\u2014") != 1:
+        raise ValueError("exactly one signature dash")
+    return entry
+
+
 def main():
-    entry = validate(ENTRY)
+    entry = audit(validate(ENTRY))
     path = output_path()
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(entry)
